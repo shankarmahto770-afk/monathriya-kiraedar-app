@@ -1,0 +1,7 @@
+{
+  "name": "Kirayedar - Rent Your Room Directly",
+  "description": "A platform where landlords can post room listings and tenants can connect directly with them. Features AI-powered description generation and price suggestions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
